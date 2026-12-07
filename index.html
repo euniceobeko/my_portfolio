@@ -5,13 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Eunice Obeko — Software Engineer</title>
     <meta name="description"
-      content="Eunice Obeko — AI Engineer · Python · Go · Cloud & DevOps, growing into AI engineering. Open to internships.">
+      content="Eunice Obeko — Software Engineer · Python · Go · Cloud & DevOps, training as an AI engineer. Open to internships.">
     <meta property="og:title" content="Eunice Obeko — Software Engineer">
     <meta property="og:description"
       content="Python · Go · Cloud & DevOps — building toward AI engineering. Open to internships.">
-    <meta property="og:image" content="assets/badge.jpg">
-    <meta name="theme-color" content="#ffffff">
-    <script>document.documentElement.classList.add("js")</script>
+    <meta property="og:image" content="https://euniceobeko.github.io/assets/badge.jpg">
+    <meta property="og:url" content="https://euniceobeko.github.io/">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#060b1f" media="(prefers-color-scheme: dark)">
+    <script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("eo-theme");document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){document.documentElement.dataset.theme="light"}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link
       href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700&family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
@@ -57,13 +59,53 @@ a{color:inherit}
 .nav .btn{min-height:44px;padding:0 20px;font-size:14px}
 @media (max-width:880px){.pill{display:none}}
 </style>
+
+<style>
+/* ===== light / dark theme ===== */
+.navr{display:flex;align-items:center;gap:8px}
+.theme{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:#ffffffd9;backdrop-filter:blur(10px);color:var(--ink);cursor:pointer;transition:transform .3s,background .3s}
+.theme:hover{transform:rotate(-18deg)}
+.theme svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;grid-area:1/1;transition:opacity .35s,transform .5s cubic-bezier(.2,.8,.2,1)}
+.theme .moon{opacity:0;transform:rotate(-90deg) scale(.5)}
+[data-theme=dark] .theme .sun{opacity:0;transform:rotate(90deg) scale(.5)}
+[data-theme=dark] .theme .moon{opacity:1;transform:none;fill:currentColor}
+html.swap,html.swap *{transition:background-color .45s,color .45s,border-color .45s!important}
+[data-theme=dark]{color-scheme:dark;--bg:#060b1f;--paper:#0e1633;--ink:#eef1fa;--ink2:#c3c9e3;--mute:#8d94b5;--line:#ffffff1f}
+[data-theme=dark] body::before{background-image:radial-gradient(#ffffff10 1px,transparent 1.2px)}
+[data-theme=dark] .brand,[data-theme=dark] .pill,[data-theme=dark] .theme{background:#0e1633d9}
+[data-theme=dark] .pill a.on,[data-theme=dark] .pill a:hover{background:#fff;color:#0c1a45}
+[data-theme=dark] .btn.solid{background:var(--red);border-color:var(--red);color:#fff}
+[data-theme=dark] .btn.solid:hover{background:#e00000;border-color:#e00000}
+[data-theme=dark] .kick{color:var(--ink)}
+[data-theme=dark] .ghost{-webkit-text-stroke-color:#ffffff12}
+[data-theme=dark] .creds span,[data-theme=dark] .tag,[data-theme=dark] .fam button,[data-theme=dark] .det,[data-theme=dark] .tr .ty{background:var(--paper);color:var(--ink)}
+[data-theme=dark] .orb{background:#121c42;color:var(--ink);border-color:#ffffff1f}
+[data-theme=dark] .orb.n{background:#fff;color:#0c1a45;border-color:#fff}
+[data-theme=dark] .orb.n i{background:var(--red)}
+[data-theme=dark] .seal{box-shadow:0 0 0 5px #0c1a45,0 0 0 6.5px #ffffff2e,0 18px 36px #0008}
+[data-theme=dark] .face{box-shadow:0 0 0 6px #fff,0 30px 60px #0009}
+[data-theme=dark] .rb.a{background:#13205a}
+[data-theme=dark] .rb.b{background:var(--paper)}
+[data-theme=dark] .results,[data-theme=dark] .contact{background:#0d1640;box-shadow:inset 0 0 0 1px #ffffff14}
+[data-theme=dark] .card{color:#0c1a45}
+[data-theme=dark] .card .hd{background:#0c1a45}
+[data-theme=dark] .card .bc{background:repeating-linear-gradient(90deg,#0c1a45 0 2px,transparent 2px 4px,#0c1a45 4px 5px,transparent 5px 8px,#0c1a45 8px 11px,transparent 11px 13px)}
+[data-theme=dark] .tile{box-shadow:inset 0 0 0 1px #ffffff26}
+[data-theme=dark] .fam button i{box-shadow:0 0 0 1px #ffffff55}
+[data-theme=dark] .code{background:#0e1633;box-shadow:inset 0 0 0 1px #ffffff1a}
+[data-theme=dark] .st8.done{background:#ffffff14}
+[data-theme=dark] .st8.live{color:#38d98a}
+[data-theme=dark] .st8.wip{color:#e2c47a}
+[data-theme=dark] .det .lvl[style*="0c1a45"]{background:#fff!important;color:#0c1a45!important}
+@media (max-width:880px){.theme{width:42px;height:42px}}
+</style>
     <nav class="nav" aria-label="Main"><div class="wrap">
         <a class="brand" href="#top"><i>EO</i>Eunice Obeko</a>
         <div class="pill" id="pill"><a href="#about">About</a><a
             href="#results">Results</a><a href="#skills">Skills</a><a
             href="#work">Work</a><a href="#journey">Journey</a><a
             href="#contact">Contact</a></div>
-        <a class="btn solid" href="cv.html">Résumé</a>
+        <div class="navr"><button class="theme" id="themeBtn" type="button" aria-label="Switch to dark theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><a class="btn solid" href="cv.html">Résumé</a></div>
       </div></nav>
 
     <style>
@@ -125,9 +167,9 @@ a{color:inherit}
 .js .port{opacity:0;transform:scale(.94);animation:portin 1.2s .35s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes portin{to{opacity:1;transform:none}}
 .tilt{position:absolute;inset:0;z-index:2;transform-style:preserve-3d;will-change:transform;pointer-events:none}
-.face{position:absolute;left:4%;right:4%;bottom:4%;aspect-ratio:539/620;transform-origin:50% 100%;will-change:transform;pointer-events:auto;cursor:grab;touch-action:pan-y;-webkit-mask:linear-gradient(#000 80%,transparent 99%);mask:linear-gradient(#000 80%,transparent 99%)}
+.face{position:absolute;left:8%;right:8%;bottom:4%;aspect-ratio:1;border-radius:50%;overflow:hidden;transform-origin:50% 100%;will-change:transform;pointer-events:auto;cursor:grab;touch-action:pan-y;box-shadow:0 0 0 6px #fff,0 30px 60px #0c1a4540}
 .face.grab{cursor:grabbing}
-.face img,.face canvas{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 24px 30px #0c1a4540);user-select:none;-webkit-user-select:none}
+.face img,.face canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-select:none}
 .face canvas{opacity:0}
 .face.live img{opacity:0}.face.live canvas{opacity:1}
 .orbit{position:absolute;inset:0;pointer-events:none}
@@ -202,9 +244,9 @@ a{color:inherit}
           <div class="tilt" id="tilt">
             <span class="disc"></span>
             <div class="face" id="face"><img id="faceImg"
-                src="assets/portrait.webp" alt="Portrait of Eunice Obeko"
-                width="539" height="620" draggable="false"><canvas id="faceCv"
-                width="539" height="620" aria-hidden="true"></canvas></div>
+                src="assets/portrait.jpg" alt="Portrait of Eunice Obeko"
+                width="600" height="600" draggable="false"><canvas id="faceCv"
+                width="600" height="600" aria-hidden="true"></canvas></div>
           </div>
           <div class="trail" id="trail" aria-hidden="true"></div>
           <span class="ouch" id="ouch" aria-hidden="true">Ouch!</span>
@@ -219,8 +261,7 @@ a{color:inherit}
           <p class="poke" aria-hidden="true">↖ poke &amp; pull my face</p>
         </div>
       </div>
-      <div class="wrap"><div class="meta"><span>(AI
-            engineer)</span><span>Open to internships</span><span>(Scroll
+      <div class="wrap"><div class="meta"><span>(Software engineer · AI track)</span><span>Open to internships</span><span>(Scroll
             ↓)</span></div></div>
     </header>
 
@@ -288,7 +329,7 @@ a{color:inherit}
             <p>I trained as a scientist — a <b>B.Sc. in Microbiology</b> taught
               me to form a hypothesis, test it and trust the evidence. Now I do
               the same with code.</p>
-            <p>I'm an AI engineer in the <b>Learn2Earn</b> programme,
+            <p>I'm training as an AI engineer in the <b>Learn2Earn</b> programme,
               certified in <b>Cloud &amp; DevOps</b> by NVIT. I build backends
               in <b>Python</b> and <b>Go</b>, work comfortably on Linux and Git,
               and ship to the cloud.</p>
@@ -309,14 +350,14 @@ a{color:inherit}
             <span class="pin" aria-hidden="true"></span><span class="strap"
               id="strap"></span>
             <div class="badge" id="badge" role="img"
-              aria-label="ID badge: Eunice Obeko, Software Engineer, track Backend to AI, based in Nigeria, status open">
+              aria-label="ID badge: Eunice Obeko, AI Engineering Trainee, based in Nigeria, status open">
               <div class="clip"></div>
               <div class="card">
                 <div class="hd"><span>ENGINEER ID</span><b>2026</b></div>
                 <div class="ph"><img src="assets/badge.jpg" alt
                     draggable="false"></div>
                 <div class="nm">EUNICE OBEKO</div>
-                <div class="rl">AI Engineer</div>
+                <div class="rl">AI Engineering Trainee</div>
                 <div class="row"><div><small>TRACK</small><b>AI
                       Eng.</b></div><div><small>BASE</small><b>Nigeria</b></div><div><small>STATUS</small><b
                       style="color:#1fbf6a">Open</b></div></div>
@@ -467,8 +508,8 @@ a{color:inherit}
           <p class="eb">Journey</p>
           <h2 id="jH">Education &amp; <span class="soft">experience.</span></h2>
           <div class="tl">
-            <div class="tr"><span class="n">01</span><div><h3>Software
-                  Engineering Programme</h3><p class="org"
+            <div class="tr"><span class="n">01</span><div><h3>AI Engineering
+                  Programme</h3><p class="org"
                   style="margin:6px 0 0">Learn2Earn</p><p
                   class="when">Present</p><span class="ty">Training</span></div>
               <ul><li>Build Go and Python backends in project-based sprints —
@@ -573,7 +614,7 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
     <script>
 {
 /* ======== EDIT YOUR CONTENT HERE ======== */
-const LINKEDIN = "";  // your LinkedIn URL when ready
+const LINKEDIN = "https://www.linkedin.com/in/eunice-obeko-123748454/";
 const RIBBON_A = ["Backend", "Python", "Go", "Cloud & DevOps", "REST APIs", "AI Engineering"];
 const RIBBON_B = ["Build it", "Ship it", "Test it", "Learn it"];
 // families: [key, name, colour]
@@ -737,36 +778,39 @@ let pX = null, pY = null; // pointer
 addEventListener("pointermove", e => { if (e.pointerType === "mouse") { pX = e.clientX; pY = e.clientY; } }, {passive: true});
 document.documentElement.addEventListener("mouseleave", () => { pX = pY = null; });
 
-/* eyes (image pixels) */
-const EYES = [{x: 232, y: 155}, {x: 304, y: 141}];
+/* eyes (image pixels, in the 600x600 portrait) — x, y, tilt (radians), half-width, half-height */
+const EYES = [{x: 194, y: 175, a: .17, rx: 40, ry: 16}, {x: 357, y: 222, a: .26, rx: 42, ry: 16}];
 const ctx = cv.getContext("2d");
-const off = document.createElement("canvas"); off.width = 44; off.height = 26;
-const octx = off.getContext("2d");
+const OW = 112, OH = 64;
+const off = document.createElement("canvas"); off.width = OW; off.height = OH;
+const lid = document.createElement("canvas"); lid.width = OW; lid.height = OH;
+const octx = off.getContext("2d"), lctx = lid.getContext("2d");
 let eyeX = 0, eyeY = 0, blinkAt = performance.now() + 2500, live = false;
 function drawFace(now) {
-  ctx.clearRect(0, 0, 539, 620);
-  ctx.drawImage(img, 0, 0, 539, 620);
-  // blink: 0 → 1 → 0 over 160ms
+  ctx.clearRect(0, 0, 600, 600);
+  ctx.drawImage(img, 0, 0, 600, 600);
   let b = 0; const bt = now - blinkAt;
-  if (bt > 0 && bt < 170) b = 1 - Math.abs(bt / 85 - 1);
-  if (bt >= 170) blinkAt = now + 2600 + Math.random() * 3800;
+  if (bt > 0 && bt < 180) b = 1 - Math.abs(bt / 90 - 1);
+  if (bt >= 180) blinkAt = now + 2600 + Math.random() * 3800;
   for (const e of EYES) {
-    octx.globalCompositeOperation = "source-over";
-    octx.clearRect(0, 0, 44, 26);
-    octx.drawImage(img, e.x - 22 - eyeX, e.y - 13 - eyeY, 44, 26, 0, 0, 44, 26);
-    if (b > 0) { // lid: stretch the skin just above the eye down over it
-      const h = 26 * b;
-      const lidY = Math.max(1, h * .75 + 4);
-      octx.drawImage(img, e.x - 22, e.y - 21, 44, 8, 0, 0, 44, lidY);
-      octx.strokeStyle = "rgba(38,20,14," + (.55 + .4 * b).toFixed(2) + ")"; octx.lineWidth = 1.8; octx.lineCap = "round";
-      octx.beginPath(); octx.moveTo(8, lidY - 1); octx.quadraticCurveTo(22, lidY + 2.5 * b, 36, lidY - 1); octx.stroke();
+    // eye-aligned patch with the iris nudged toward the cursor
+    octx.setTransform(1, 0, 0, 1, 0, 0); octx.globalCompositeOperation = "source-over"; octx.clearRect(0, 0, OW, OH);
+    octx.translate(OW / 2 + eyeX, OH / 2 + eyeY); octx.rotate(-e.a); octx.drawImage(img, -e.x, -e.y);
+    octx.setTransform(1, 0, 0, 1, 0, 0);
+    if (b > 0) { // blink: stretch the skin above the eye down over it, then a lash line
+      lctx.setTransform(1, 0, 0, 1, 0, 0); lctx.clearRect(0, 0, OW, OH);
+      lctx.translate(OW / 2, OH / 2); lctx.rotate(-e.a); lctx.drawImage(img, -e.x, -e.y);
+      const top = OH / 2 - e.ry - 10, lidY = top + (e.ry * 2 + 10) * b;
+      octx.drawImage(lid, 0, top, OW, 9, 0, top, OW, Math.max(1, lidY - top));
+      octx.strokeStyle = "rgba(40,22,16," + (.5 + .45 * b).toFixed(2) + ")"; octx.lineWidth = 2.4; octx.lineCap = "round";
+      octx.beginPath(); octx.moveTo(OW / 2 - e.rx * .85, lidY - 2); octx.quadraticCurveTo(OW / 2, lidY + 4 * b, OW / 2 + e.rx * .85, lidY - 2); octx.stroke();
     }
     octx.globalCompositeOperation = "destination-in";
-    octx.save(); octx.translate(22, 13); octx.scale(1, .5);
-    const g = octx.createRadialGradient(0, 0, 0, 0, 0, 15);
-    g.addColorStop(0, "#000"); g.addColorStop(.62, "#000"); g.addColorStop(1, "transparent");
-    octx.fillStyle = g; octx.beginPath(); octx.arc(0, 0, 15, 0, Math.PI * 2); octx.fill(); octx.restore();
-    ctx.drawImage(off, e.x - 22, e.y - 13);
+    octx.save(); octx.translate(OW / 2, OH / 2); octx.scale(1, e.ry / e.rx);
+    const g = octx.createRadialGradient(0, 0, 0, 0, 0, e.rx);
+    g.addColorStop(0, "#000"); g.addColorStop(.6, "#000"); g.addColorStop(1, "transparent");
+    octx.fillStyle = g; octx.beginPath(); octx.arc(0, 0, e.rx, 0, Math.PI * 2); octx.fill(); octx.restore();
+    ctx.save(); ctx.translate(e.x, e.y); ctx.rotate(e.a); ctx.drawImage(off, -OW / 2, -OH / 2); ctx.restore();
   }
 }
 function startFace() { if (live || calm) return; try { drawFace(performance.now()); face.classList.add("live"); live = true; } catch (e) {} }
@@ -819,13 +863,13 @@ function loop(now) {
     // look direction from between the eyes
     let nx = 0, ny = 0;
     if (pX !== null && !coarse) {
-      const ex = r.left + r.width * (268 / 539), ey = r.top + r.height * (148 / 620);
+      const ex = r.left + r.width * (276 / 600), ey = r.top + r.height * (198 / 600);
       const dx = pX - ex, dy = pY - ey, d = Math.hypot(dx, dy) || 1, k = Math.min(1, d / 320);
       nx = dx / d * k; ny = dy / d * k;
     }
     const s = 1 - Math.exp(-dt / 140);
     tX += (nx - tX) * s; tY += (ny - tY) * s;
-    eyeX = tX * 3.2; eyeY = tY * 1.8;
+    eyeX = tX * 6; eyeY = tY * 3;
     tilt.style.transform = `perspective(1000px) rotateY(${tX * 7}deg) rotateX(${-tY * 5}deg) translate3d(${tX * 6}px,${tY * 4}px,0)`;
     // rubber spring
     if (!pull.down) { pull.vx += -pull.x * .09; pull.vy += -pull.y * .09; pull.vx *= .82; pull.vy *= .82; pull.x += pull.vx; pull.y += pull.vy; }
@@ -853,6 +897,17 @@ if (calm) {
   const pr = port.getBoundingClientRect();
   orbs.forEach((o, i) => { const a = i / orbs.length * Math.PI * 2; o.style.transform = `translate(${pr.width / 2 + Math.cos(a) * pr.width * .56 - o.offsetWidth / 2}px,${pr.height * .5 + Math.sin(a) * pr.width * .16}px)`; o.style.zIndex = Math.sin(a) > 0 ? 3 : 1; });
 } else requestAnimationFrame(loop);
+
+/* theme toggle */
+const themeBtn = $("themeBtn");
+function setThemeLabel() { const d = document.documentElement.dataset.theme === "dark"; themeBtn.setAttribute("aria-label", d ? "Switch to light theme" : "Switch to dark theme"); }
+setThemeLabel();
+themeBtn.addEventListener("click", () => {
+  const root = document.documentElement, next = root.dataset.theme === "dark" ? "light" : "dark";
+  root.classList.add("swap"); root.dataset.theme = next; setThemeLabel();
+  try { localStorage.setItem("eo-theme", next); } catch (e) {}
+  setTimeout(() => root.classList.remove("swap"), 500);
+});
 
 /* reveal + active nav */
 const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); seen.unobserve(e.target); } }), {threshold: .08});
