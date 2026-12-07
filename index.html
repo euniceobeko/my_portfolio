@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Eunice Obeko — Software Engineer</title>
+    <meta name="description"
+      content="Eunice Obeko — AI Engineer · Python · Go · Cloud & DevOps, growing into AI engineering. Open to internships.">
+    <meta property="og:title" content="Eunice Obeko — Software Engineer">
+    <meta property="og:description"
+      content="Python · Go · Cloud & DevOps — building toward AI engineering. Open to internships.">
+    <meta property="og:image" content="assets/badge.jpg">
+    <meta name="theme-color" content="#ffffff">
+    <script>document.documentElement.classList.add("js")</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700&family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet">
+    <style>
+/* VOICE: confident editorial — a design-magazine profile of a young engineer who ships
+   IDEA: an engineer's ID badge, a signed name and a printed spec sheet on ivory paper
+   PICTURE: her cut-out portrait on a navy disc with a spinning credential seal; a lanyard ID badge you can swing
+   COLOUR and TYPE: white, navy #0c1a45, signal red #ff0000 as the lead accent, gold #c9a24a for small touches; Inter Tight + Caveat + JetBrains Mono
+   LAYOUT: pill nav, split hero, crossing ribbons, about + badge, navy results, periodic skills, numbered work list, timeline, contact */
+:root{color-scheme:light;--bg:#ffffff;--paper:#f6f7fb;--ink:#0c1a45;--ink2:#2b3560;--mute:#6b6f86;--line:#0c1a451f;--gold:#c9a24a;--gold2:#e2c47a;--red:#ff0000;--red2:#ff2b2b;--navy:#0c1a45}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(#0c1a4512 1px,transparent 1.2px);background-size:22px 22px}
+h1,h2,h3{margin:0;line-height:.98;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
+h2 .soft,h1 .soft{color:var(--red)}
+a{color:inherit}
+.mono{font-family:"JetBrains Mono",monospace}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:700 15px "Inter Tight",sans-serif;text-decoration:none;border:1.5px solid var(--ink);cursor:pointer;transition:transform .25s,background .25s,color .25s;background:transparent;color:var(--ink)}
+.btn:hover{transform:translateY(-2px)}
+.btn.solid{background:var(--ink);color:#fff}
+.btn.solid:hover{background:var(--red);border-color:var(--red)}
+.btn:not(.solid):hover{border-color:var(--red);color:var(--red)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2.5px solid var(--gold);outline-offset:3px}
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity 1s,transform 1s cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+  </head>
+  <body>
+
+    <style>
+.nav{position:fixed;top:14px;left:0;right:0;z-index:40}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:16px;letter-spacing:-.01em;padding:6px 14px 6px 6px;border-radius:999px;background:#ffffffd9;backdrop-filter:blur(10px);border:1px solid var(--line)}
+.brand i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--red);box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--gold);color:#fff;font:800 13px "Inter Tight",sans-serif;font-style:normal}
+.pill{display:flex;gap:2px;padding:5px;border-radius:999px;background:#ffffffd9;backdrop-filter:blur(10px);border:1px solid var(--line)}
+.pill a{padding:8px 15px;border-radius:999px;text-decoration:none;font:600 14px "Inter Tight",sans-serif;color:var(--ink2);white-space:nowrap;transition:background .2s,color .2s}
+.pill a.on,.pill a:hover{background:var(--ink);color:#fff}
+.nav .btn{min-height:44px;padding:0 20px;font-size:14px}
+@media (max-width:880px){.pill{display:none}}
+</style>
+    <nav class="nav" aria-label="Main"><div class="wrap">
+        <a class="brand" href="#top"><i>EO</i>Eunice Obeko</a>
+        <div class="pill" id="pill"><a href="#about">About</a><a
+            href="#results">Results</a><a href="#skills">Skills</a><a
+            href="#work">Work</a><a href="#journey">Journey</a><a
+            href="#contact">Contact</a></div>
+        <a class="btn solid" href="cv.html">Résumé</a>
+      </div></nav>
+
+    <style>
+.hero{position:relative;min-height:100svh;padding:120px 0 0;display:flex;flex-direction:column;overflow:hidden}
+.ghost{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);font:900 clamp(120px,22vw,320px)/.8 "Inter Tight",sans-serif;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px #0c1a4510;white-space:nowrap;pointer-events:none;z-index:0}
+.hg{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,50px);align-items:center;flex:1}
+.kick{margin:0;display:flex;align-items:center;gap:10px;font:700 13px "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#0a0a0a}
+.kick::before{content:"";width:28px;height:2px;background:var(--red)}
+.sig{display:block;margin:16px 0 4px 2px;font:700 clamp(30px,3.6vw,46px)/1 "Caveat",cursive;color:var(--red);transform:rotate(-3deg);transform-origin:left;position:relative;z-index:2}
+.sig .ul{display:block;width:min(260px,70%);height:14px;margin:0 0 0 10px}
+.sig .ul path{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.4s 2.2s ease forwards}
+.sig .sw{display:inline-block}
+.pen{position:absolute;width:30px;height:90px;left:0;top:-40px;opacity:0;pointer-events:none}
+.js .sig .sw{clip-path:inset(-20% 100% -20% 0);animation:write 2s .5s cubic-bezier(.45,.1,.4,1) forwards}
+.js .pen{animation:penmove 2s .5s cubic-bezier(.45,.1,.4,1) forwards}
+@keyframes write{to{clip-path:inset(-20% -2% -20% 0)}}
+@keyframes penmove{0%{opacity:1;left:-4px}92%{opacity:1;left:calc(var(--sw,300px) - 8px)}100%{opacity:0;left:calc(var(--sw,300px) + 10px)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero h1{font-size:clamp(54px,7.6vw,112px);font-weight:900;letter-spacing:-.05em;line-height:.9}
+.hero h1 b{color:var(--red)}
+.lede{max-width:44ch;font-size:clamp(16px,1.4vw,18px);color:var(--ink2);margin:22px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.creds span{padding:7px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);font:600 13px "Inter Tight",sans-serif}
+.creds span b{color:var(--gold)}
+.port{position:relative;justify-self:center;width:min(470px,88vw);aspect-ratio:1/1.08;margin-bottom:34px}
+.disc{position:absolute;left:8%;right:8%;bottom:4%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 30% 25%,#1f3480,#0c1a45 65%);box-shadow:0 40px 80px #0c1a4540}
+.disc::before{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-linear-gradient(135deg,#ffffff0a 0 2px,transparent 2px 14px)}
+.disc::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:1.5px dashed var(--gold);opacity:.8}
+.port .mask{position:absolute;left:8%;right:8%;bottom:4%;aspect-ratio:1;border-radius:0 0 50% 50%/0 0 50% 50%;overflow:hidden}
+.seal{position:absolute;right:-2%;bottom:10%;width:clamp(108px,12vw,140px);aspect-ratio:1;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;box-shadow:0 0 0 5px var(--navy),0 18px 36px #0c1a4559;z-index:3}
+.seal svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 24s linear infinite}
+.seal b{width:44%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--navy);font:900 clamp(17px,1.8vw,22px) "Inter Tight",sans-serif;letter-spacing:-.03em;box-shadow:0 0 0 2.5px #fff}
+@keyframes spin{to{transform:rotate(1turn)}}
+.tag{position:absolute;left:-2%;top:20%;display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:12px;background:#fff;border:1px solid var(--line);box-shadow:0 14px 30px #101a3c22;font:700 13px "Inter Tight",sans-serif;z-index:3;animation:bob 7s ease-in-out infinite}
+.tag i{width:9px;height:9px;border-radius:50%;background:#1fbf6a;box-shadow:0 0 0 0 #1fbf6a88;animation:ping 2.4s infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes ping{70%{box-shadow:0 0 0 9px #1fbf6a00}}
+.orn{position:absolute;z-index:0;pointer-events:none;animation:bob 9s ease-in-out infinite}
+.o1{width:58px;right:4%;top:15%}.o2{width:76px;left:2%;bottom:15%;animation-delay:-3s}.o3{width:34px;left:46%;top:18%;animation-delay:-5s}
+.o4{width:26px;right:9%;bottom:20%;animation-delay:-2s}.o5{width:24px;left:3%;top:32%;animation-delay:-6s}.o6{width:52px;right:22%;top:12%;animation-delay:-4s}
+@media (max-width:900px){.o1{right:3%;top:9%;width:44px}.o2,.o5,.o6{display:none}.o3{left:6%;top:14%}.o4{right:6%;bottom:auto;top:52%}}
+.meta{position:relative;z-index:1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 0;margin-top:26px;border-top:1px solid var(--line);font:500 12px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.meta span:nth-child(2)::before{content:"●";color:#1fbf6a;margin-right:8px}
+@media (max-width:900px){.hg{grid-template-columns:1fr}.port{order:-1;width:min(340px,80vw)}.hero{padding-top:96px}.tag{left:0;top:12%}}
+</style>
+
+    <style>
+/* hero motion: intro, revolving skills, eyes that follow, poke & pull */
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+.hero h1 .ln>span{display:block}
+.js .hero h1 .ln>span{transform:translateY(110%);animation:lineup 1.1s cubic-bezier(.2,.8,.2,1) forwards}
+.js .hero h1 .ln:nth-child(1)>span{animation-delay:.15s}
+.js .hero h1 .ln:nth-child(2)>span{animation-delay:.3s}
+@keyframes lineup{to{transform:none}}
+.js .intro{opacity:0;transform:translateY(22px);animation:fadeup .9s cubic-bezier(.2,.8,.2,1) forwards}
+.js .i1{animation-delay:.7s}.js .i2{animation-delay:.95s}.js .i3{animation-delay:1.15s}
+@keyframes fadeup{to{opacity:1;transform:none}}
+.js .port{opacity:0;transform:scale(.94);animation:portin 1.2s .35s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes portin{to{opacity:1;transform:none}}
+.tilt{position:absolute;inset:0;z-index:2;transform-style:preserve-3d;will-change:transform;pointer-events:none}
+.face{position:absolute;left:4%;right:4%;bottom:4%;aspect-ratio:539/620;transform-origin:50% 100%;will-change:transform;pointer-events:auto;cursor:grab;touch-action:pan-y;-webkit-mask:linear-gradient(#000 80%,transparent 99%);mask:linear-gradient(#000 80%,transparent 99%)}
+.face.grab{cursor:grabbing}
+.face img,.face canvas{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 24px 30px #0c1a4540);user-select:none;-webkit-user-select:none}
+.face canvas{opacity:0}
+.face.live img{opacity:0}.face.live canvas{opacity:1}
+.orbit{position:absolute;inset:0;pointer-events:none}
+.orb{position:absolute;left:0;top:0;display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;background:#fff;border:1px solid var(--line);box-shadow:0 10px 24px #0c1a4522;font:700 13px "Inter Tight",sans-serif;color:var(--ink);white-space:nowrap;will-change:transform,opacity}
+.orb i{width:7px;height:7px;border-radius:50%;background:var(--red)}
+.orb.n{background:var(--navy);color:#fff;border-color:var(--navy)}
+.orb.n i{background:#fff}
+.trail{position:absolute;inset:0;pointer-events:none;z-index:5}
+.tt{position:absolute;padding:6px 12px;border-radius:8px;background:var(--navy);color:#fff;font:700 12px "JetBrains Mono",monospace;white-space:nowrap;animation:ttpop 1.3s cubic-bezier(.2,.8,.2,1) forwards}
+.tt.r{background:var(--red)}
+@keyframes ttpop{0%{opacity:0;transform:translate(-50%,-50%) scale(.5) rotate(var(--rot))}18%{opacity:1;transform:translate(-50%,-70%) scale(1) rotate(var(--rot))}70%{opacity:1}100%{opacity:0;transform:translate(-50%,-140%) scale(.9) rotate(var(--rot))}}
+.ouch{position:absolute;z-index:6;left:58%;top:6%;padding:8px 14px;border-radius:14px 14px 14px 4px;background:var(--red);color:#fff;font:800 15px "Inter Tight",sans-serif;opacity:0;transform:scale(.6);transition:opacity .25s,transform .35s cubic-bezier(.3,1.6,.5,1);pointer-events:none}
+.ouch.on{opacity:1;transform:none}
+.poke{position:absolute;left:50%;bottom:-34px;transform:translateX(-50%);margin:0;font:500 12px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
+.tag,.seal{z-index:4}
+@media (max-width:900px){.orb{font-size:11px;padding:5px 10px}.poke{bottom:-28px;font-size:10.5px}}
+</style>
+    <header class="hero" id="top">
+      <span class="ghost" aria-hidden="true">EUNICE</span>
+      <svg class="orn o1" viewBox="0 0 60 60" aria-hidden="true"><rect x="16"
+          y="16" width="28" height="28" transform="rotate(45 30 30)"
+          fill="#0c1a45" /><rect x="22" y="22" width="16" height="16"
+          transform="rotate(45 30 30)" fill="none" stroke="#ffffff"
+          stroke-width="2" /><circle cx="54" cy="8" r="3"
+          fill="#ff0000" /></svg>
+      <svg class="orn o2" viewBox="0 0 80 80" aria-hidden="true"><g
+          stroke="#c9a24a" stroke-width="2"><path
+            d="M4 40 40 4M14 50 50 14M24 60 60 24M34 70 70 34" /></g></svg>
+      <svg class="orn o4" viewBox="0 0 40 40" aria-hidden="true"><rect x="12"
+          y="12" width="16" height="16" transform="rotate(45 20 20)"
+          fill="#ff0000" /></svg>
+      <svg class="orn o5" viewBox="0 0 40 40" aria-hidden="true"><path
+          d="M20 6v28M6 20h28" stroke="#ff0000" stroke-width="3"
+          stroke-linecap="round" /></svg>
+      <svg class="orn o6" viewBox="0 0 60 20" aria-hidden="true"><circle cx="6"
+          cy="10" r="4" fill="#ff0000" /><circle cx="24" cy="10" r="4"
+          fill="none" stroke="#ff0000" stroke-width="2" /><circle cx="42"
+          cy="10" r="4" fill="#ff0000" /></svg>
+      <svg class="orn o3" viewBox="0 0 40 40" aria-hidden="true"><rect x="10"
+          y="10" width="20" height="20" transform="rotate(45 20 20)" fill="none"
+          stroke="#ff0000" stroke-width="2.5" /></svg>
+      <div class="wrap hg">
+        <div>
+          <p class="kick">Eunice Obeko — Software Engineer</p>
+          <span class="sig" aria-hidden="true"><span class="sw">Aspiring AI
+              engineer</span><svg class="pen" viewBox="0 0 40 120"><g
+                transform="rotate(32 20 60)"><rect x="13" y="4" width="14"
+                  height="78" rx="6" fill="#0c1a45" /><rect x="13" y="20"
+                  width="14" height="5" fill="#c9a24a" /><rect x="13" y="60"
+                  width="14" height="4" fill="#c9a24a" /><path
+                  d="M13 82h14l-7 30z" fill="#c9a24a" /><path d="M20 96v16"
+                  stroke="#0c1a45" stroke-width="1.5" /></g></svg><svg
+              class="ul" viewBox="0 0 360 20"><path d="M4 14C80 4 180 18 356 6"
+                stroke="#c9a24a" stroke-width="2.5" fill="none"
+                stroke-linecap="round" /></svg></span>
+          <h1 aria-label="Eunice Obeko"><span
+              class="ln"><span>Eunice</span></span><span
+              class="ln"><span>Obeko<b>.</b></span></span></h1>
+          <p class="lede intro i1">I build backends in <b>Python</b> and
+            <b>Go</b>, ship them to the cloud, and I'm growing that foundation
+            into <b>AI engineering</b> — one real project at a time.</p>
+          <div class="cta intro i2"><a class="btn solid" href="#work">See my
+              work →</a><a class="btn" href="cv.html">View résumé</a><a
+              class="btn" href="https://github.com/euniceobeko" target="_blank"
+              rel="noopener">GitHub ↗</a></div>
+          <div class="creds intro i3"><span><b>✦</b> Cloud &amp; DevOps ·
+              NVIT</span><span><b>✦</b> Learn2Earn</span><span><b>✦</b> B.Sc.
+              Microbiology</span></div>
+        </div>
+        <div class="port" id="port">
+          <div class="orbit" id="orbit" aria-hidden="true"></div>
+          <div class="tilt" id="tilt">
+            <span class="disc"></span>
+            <div class="face" id="face"><img id="faceImg"
+                src="assets/portrait.webp" alt="Portrait of Eunice Obeko"
+                width="539" height="620" draggable="false"><canvas id="faceCv"
+                width="539" height="620" aria-hidden="true"></canvas></div>
+          </div>
+          <div class="trail" id="trail" aria-hidden="true"></div>
+          <span class="ouch" id="ouch" aria-hidden="true">Ouch!</span>
+          <span class="tag"><i></i>Open to internships</span>
+          <span class="seal" aria-hidden="true"><svg
+              viewBox="0 0 100 100"><defs><path id="cp"
+                  d="M50 50m-37 0a37 37 0 1 1 74 0a37 37 0 1 1-74 0" /></defs><text
+                font-family="JetBrains Mono,monospace" font-size="8"
+                font-weight="700" fill="#ffffff"><textpath href="#cp"
+                  textLength="228" lengthAdjust="spacing">PYTHON ◆ GO ◆ CLOUD ◆
+                  DEVOPS ◆ AI ◆</textpath></text></svg><b>EO</b></span>
+          <p class="poke" aria-hidden="true">↖ poke &amp; pull my face</p>
+        </div>
+      </div>
+      <div class="wrap"><div class="meta"><span>(AI
+            engineer)</span><span>Open to internships</span><span>(Scroll
+            ↓)</span></div></div>
+    </header>
+
+    <style>
+.ribbons{position:relative;height:clamp(150px,17vw,200px);overflow:hidden;margin:10px 0 0}
+.rb{position:absolute;left:-5%;right:-5%;white-space:nowrap;overflow:hidden;padding:14px 0}
+.rb .t{display:inline-flex;gap:28px;padding-right:28px;animation:mq 48s linear infinite;will-change:transform}
+.rb.a{top:22%;transform:rotate(-3deg);background:var(--ink);border-block:3px solid var(--red);color:#fff;font:800 clamp(22px,2.8vw,36px)/1 "Inter Tight",sans-serif;letter-spacing:-.02em;z-index:2;box-shadow:0 14px 30px #101a3c33}
+.rb.a i{color:var(--red2);font-style:normal}
+.rb.b{top:40%;transform:rotate(2.5deg);background:#fff;border-block:1.5px solid var(--gold);font:800 clamp(20px,2.6vw,32px)/1 "Inter Tight",sans-serif;color:transparent;-webkit-text-stroke:1.2px var(--ink)}
+.rb.b .t{animation-direction:reverse;animation-duration:56s}
+.rb.b i{font-style:normal;color:var(--red);-webkit-text-stroke:0}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+    <div class="ribbons" aria-hidden="true">
+      <div class="rb b"><div class="t" id="rbB"></div></div>
+      <div class="rb a"><div class="t" id="rbA"></div></div>
+    </div>
+
+    <style>
+.sec{position:relative;padding:clamp(80px,10vw,130px) 0}
+.eb{margin:0 0 14px;display:flex;align-items:center;gap:10px;font:700 12px "JetBrains Mono",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+.eb::before{content:"";width:9px;height:9px;background:var(--red);transform:rotate(45deg);box-shadow:5px -5px 0 -1px var(--gold)}
+.eb::after{content:"";width:46px;height:1.5px;background:linear-gradient(90deg,var(--gold),transparent)}
+.sec h2{font-size:clamp(36px,5vw,64px);font-weight:900;letter-spacing:-.045em}
+.intro{max-width:56ch;color:var(--ink2);font-size:17px;margin:16px 0 0}
+.about{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(30px,5vw,70px);align-items:start}
+.about p{font-size:17px;color:var(--ink2);margin:0 0 16px}
+.about p b{color:var(--ink)}
+.quote{margin:28px 0 0;padding-left:20px;border-left:3px solid var(--red);font:700 italic clamp(18px,1.8vw,21px)/1.4 "Inter Tight",sans-serif;color:var(--ink)}
+.facts{margin:30px 0 0;border-top:1px solid var(--line)}
+.facts div{display:grid;grid-template-columns:9em 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.facts dt{font:500 12px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);padding-top:3px}
+.facts dd{margin:0;font-weight:700;font-size:15.5px}
+.lan{position:relative;height:600px;display:flex;justify-content:center}
+.pin{position:absolute;top:0;left:50%;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:var(--red);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--gold),0 6px 12px #0c1a4540;z-index:3}
+.strap{position:absolute;top:12px;left:50%;width:22px;height:118px;margin-left:-11px;background:linear-gradient(90deg,transparent 0 4px,#c9a24a 4px 5.5px,transparent 5.5px 16.5px,#c9a24a 16.5px 18px,transparent 18px),var(--red);border-radius:3px;transform-origin:50% 0}
+.badge{position:absolute;top:118px;left:50%;width:270px;margin-left:-135px;transform-origin:50% -106px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;filter:drop-shadow(0 30px 40px #101a3c40)}
+.badge:active{cursor:grabbing}
+.clip{width:46px;height:30px;margin:0 auto -6px;border-radius:8px 8px 4px 4px;background:linear-gradient(#d9dbe3,#9aa0b3);border:2px solid #7d8399;position:relative;z-index:2}
+.card{background:#fff;border-radius:18px;overflow:hidden;border:1px solid #101a3c22}
+.card .hd{display:flex;justify-content:space-between;padding:14px 18px;background:var(--ink);border-bottom:3px solid var(--red);color:#fff;font:700 11px "JetBrains Mono",monospace;letter-spacing:.16em}
+.card .hd b{color:var(--red2)}
+.card .ph{width:130px;height:130px;margin:20px auto 12px;border-radius:16px;overflow:hidden;border:3px solid var(--red);box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--gold);background:#ddd}
+.card .ph img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.card .nm{text-align:center;font:900 22px "Inter Tight",sans-serif;letter-spacing:-.02em}
+.card .rl{text-align:center;font:600 13px "Inter Tight",sans-serif;color:var(--mute);margin-bottom:14px}
+.card .row{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 18px 14px;text-align:center}
+.card .row small{display:block;font:500 9px "JetBrains Mono",monospace;letter-spacing:.1em;color:var(--mute)}
+.card .row b{font:800 12px/1.2 "Inter Tight",sans-serif;display:block}
+.card .row{gap:10px!important}
+.card .bc{height:34px;margin:0 18px 16px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 8px,var(--ink) 8px 11px,transparent 11px 13px)}
+.lhint{position:absolute;bottom:0;left:0;right:0;text-align:center;font:500 12px "JetBrains Mono",monospace;letter-spacing:.12em;color:var(--mute)}
+@media (max-width:560px){.facts div{grid-template-columns:7em 1fr}.kick{font-size:11px;letter-spacing:.08em}.kick::before{width:18px}}
+@media (max-width:900px){.about{grid-template-columns:1fr}.lan{height:560px;margin-top:10px}.badge{width:250px;margin-left:-125px}}
+</style>
+    <main>
+      <section class="sec" id="about" aria-labelledby="abH">
+        <div class="wrap about">
+          <div class="rv">
+            <p class="eb">About</p>
+            <h2 id="abH">Hi, I'm <span class="soft">Eunice.</span></h2>
+            <p class="intro" style="margin-bottom:24px">From microbiology to
+              machines.</p>
+            <p>I trained as a scientist — a <b>B.Sc. in Microbiology</b> taught
+              me to form a hypothesis, test it and trust the evidence. Now I do
+              the same with code.</p>
+            <p>I'm an AI engineer in the <b>Learn2Earn</b> programme,
+              certified in <b>Cloud &amp; DevOps</b> by NVIT. I build backends
+              in <b>Python</b> and <b>Go</b>, work comfortably on Linux and Git,
+              and ship to the cloud.</p>
+            <p>My direction is <b>AI engineering</b>: the APIs, data and cloud
+              services that turn AI models into products people actually use.
+              Backend first, then APIs, then LLMs.</p>
+            <p class="quote">“Build it. Ship it. Test the edges. Then make it
+              better.”</p>
+            <dl class="facts">
+              <div><dt>Based in</dt><dd>Nigeria · remote-ready</dd></div>
+              <div><dt>Training</dt><dd>Learn2Earn — AI
+                  Engineering</dd></div>
+              <div><dt>Certified</dt><dd>Cloud &amp; DevOps — NVIT</dd></div>
+              <div><dt>Degree</dt><dd>B.Sc. Microbiology</dd></div>
+            </dl>
+          </div>
+          <div class="lan rv" aria-label="Eunice's engineer ID badge">
+            <span class="pin" aria-hidden="true"></span><span class="strap"
+              id="strap"></span>
+            <div class="badge" id="badge" role="img"
+              aria-label="ID badge: Eunice Obeko, Software Engineer, track Backend to AI, based in Nigeria, status open">
+              <div class="clip"></div>
+              <div class="card">
+                <div class="hd"><span>ENGINEER ID</span><b>2026</b></div>
+                <div class="ph"><img src="assets/badge.jpg" alt
+                    draggable="false"></div>
+                <div class="nm">EUNICE OBEKO</div>
+                <div class="rl">AI Engineer</div>
+                <div class="row"><div><small>TRACK</small><b>AI
+                      Eng.</b></div><div><small>BASE</small><b>Nigeria</b></div><div><small>STATUS</small><b
+                      style="color:#1fbf6a">Open</b></div></div>
+                <div class="bc"></div>
+              </div>
+            </div>
+            <p class="lhint">← drag the badge →</p>
+          </div>
+        </div>
+      </section>
+
+      <style>
+.results{background:var(--ink);color:#fff;border-radius:32px;border-top:4px solid var(--red);margin:0 clamp(8px,2vw,24px);overflow:hidden;position:relative}
+.results::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:48px 48px;-webkit-mask:linear-gradient(180deg,#000,transparent 80%);mask:linear-gradient(180deg,#000,transparent 80%)}
+.results .eb{color:var(--red2)}
+.results h2 .soft{color:var(--red2)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:50px;position:relative}
+.st{padding:26px 22px;border-radius:22px;background:#ffffff0a;border:1px solid #ffffff1f;position:relative;overflow:hidden}
+.st::before{content:"";position:absolute;left:22px;right:22px;top:0;height:3px;background:linear-gradient(90deg,var(--red) 0 70%,var(--gold) 70%);border-radius:0 0 3px 3px}
+.st small{display:inline-block;padding:3px 10px;border-radius:999px;background:#ffffff14;font:600 11px "Inter Tight",sans-serif;margin-bottom:14px}
+.st b{display:block;font:900 clamp(46px,4.8vw,64px)/.9 "Inter Tight",sans-serif;letter-spacing:-.05em}
+.st b sup{font-size:.45em;color:var(--red2);vertical-align:top;margin-left:2px}
+.st h3{font-size:18px;letter-spacing:-.01em;margin:12px 0 6px;line-height:1.2}
+.st p{margin:0;color:#b9bfdd;font-size:14.5px}
+@media (max-width:960px){.stats{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.stats{grid-template-columns:1fr}}
+</style>
+      <section class="sec results" id="results" aria-labelledby="rsH">
+        <div class="wrap rv">
+          <p class="eb">Results</p>
+          <h2 id="rsH">Numbers I can <span class="soft">stand
+              behind.</span></h2>
+          <div class="stats">
+            <div class="st"><small>Portfolio</small><b
+                data-count="7">0</b><h3>Projects built</h3><p>From Go servers to
+                a live web app with real users.</p></div>
+            <div class="st"><small>Backend</small><b
+                data-count="2">0</b><h3>Backend languages</h3><p>Python (Django,
+                Flask) and Go (net/http).</p></div>
+            <div class="st"><small>Live</small><b
+                data-count="1">0</b><h3>Product with real users</h3><p>An event
+                site that registered real attendees into Google
+                Sheets.</p></div>
+            <div class="st"><small>NVIT</small><b data-count="1">0</b><h3>Cloud
+                &amp; DevOps certification</h3><p>Cloud infrastructure, Linux
+                and DevOps practice.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <style>
+.fam{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 22px}
+.fam button{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:700 14px "Inter Tight",sans-serif;color:var(--ink);cursor:pointer}
+.fam button i{width:12px;height:12px;border-radius:3px}
+.fam button[aria-pressed=true]{border-color:var(--red);background:var(--red);color:#fff}
+.pt{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start}
+.tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.tile{position:relative;aspect-ratio:1/1.05;border-radius:14px;padding:10px 11px;text-align:left;border:0;cursor:pointer;color:#fff;font:inherit;transition:transform .2s,opacity .3s,filter .3s}
+.tile:hover,.tile.sel{transform:translateY(-4px) scale(1.03);box-shadow:0 14px 26px #101a3c44}
+.tile.sel{outline:3px solid var(--red);outline-offset:2px}
+.tile.dim{opacity:.22;filter:saturate(.4)}
+.tile small{display:block;font:500 10px "JetBrains Mono",monospace;opacity:.75}
+.tile b{display:block;font:900 clamp(20px,2.2vw,28px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em;margin-top:6px}
+.tile span{position:absolute;left:11px;right:8px;bottom:9px;font:600 11px/1.2 "Inter Tight",sans-serif;opacity:.9}
+.tile.l::after{content:"";position:absolute;top:9px;right:9px;width:8px;height:8px;border-radius:50%;border:1.5px solid #fff}
+.det{position:sticky;top:96px;padding:24px;border-radius:22px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);box-shadow:0 18px 40px #0c1a4514;min-height:250px}
+.det small{font:500 11px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.det .sym{display:block;font:900 60px/1 "Inter Tight",sans-serif;letter-spacing:-.05em;margin:10px 0 4px}
+.det h3{font-size:22px;letter-spacing:-.02em;margin-bottom:6px}
+.det .lvl{display:inline-block;padding:3px 10px;border-radius:999px;font:700 11px "Inter Tight",sans-serif;margin-bottom:12px}
+.det p{margin:0;color:var(--ink2);font-size:15px}
+.leg{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font:500 12px "JetBrains Mono",monospace;color:var(--mute)}
+@media (max-width:980px){.pt{grid-template-columns:1fr}.det{position:static;order:-1;min-height:0}.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:480px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+      <section class="sec" id="skills" aria-labelledby="skH">
+        <div class="wrap rv">
+          <p class="eb">Skills</p>
+          <h2 id="skH">The periodic table <span class="soft">of my
+              toolkit.</span></h2>
+          <p class="intro">Tap an element to see where I've used it, or pick a
+            family to light it up.</p>
+          <div class="fam" id="fam" role="group"
+            aria-label="Skill families"></div>
+          <div class="pt">
+            <div><div class="tiles" id="tiles"></div>
+              <div class="leg"><span>■ Solid tile — I build with
+                  it</span><span>○ Ring — actively learning</span></div></div>
+            <aside class="det" id="det" aria-live="polite"></aside>
+          </div>
+        </div>
+      </section>
+
+      <style>
+.list{margin-top:40px;border-top:2px solid var(--ink)}
+.pj{border-bottom:1px solid var(--line)}
+.pj>button{width:100%;display:grid;grid-template-columns:3.2em minmax(0,1fr) auto auto;gap:18px;align-items:center;padding:20px 4px;background:none;border:0;cursor:pointer;text-align:left;color:var(--ink);font:inherit}
+.pj .n{font:700 13px "JetBrains Mono",monospace;color:var(--red)}
+.pj .t{font:800 clamp(22px,3vw,38px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.04em;transition:color .25s,transform .35s}
+.pj>button:hover .t{color:var(--red);transform:translateX(8px)}
+.pj .k{font:600 13px "Inter Tight",sans-serif;color:var(--mute);text-align:right}
+.st8{padding:4px 11px;border-radius:999px;font:700 11px "Inter Tight",sans-serif;white-space:nowrap}
+.st8.live{background:#1fbf6a1f;color:#0f8a4a}.st8.wip{background:#c9a24a26;color:#8a6420}.st8.done{background:#101a3c12;color:var(--ink2)}
+.pj .plus{display:none}
+.body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.2,.8,.2,1)}
+.pj.open .body{grid-template-rows:1fr}
+.body>div{overflow:hidden}
+.bi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;padding:0 4px 30px 4.4em}
+.bi p{margin:0 0 14px;color:var(--ink2);font-size:16.5px}
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px;margin:6px 0 18px}
+.spec small{display:block;font:500 11px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.spec b{font-weight:700;font-size:15px}
+.lk{display:flex;gap:16px;flex-wrap:wrap}
+.lk a{font-weight:800;text-decoration:none;border-bottom:2px solid var(--red)}
+.shot{border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 50px #101a3c26;background:var(--ink)}
+.shot .bar{display:flex;gap:6px;padding:9px 12px;background:#16265e}
+.shot .bar i{width:9px;height:9px;border-radius:50%;background:#ff5f57}.shot .bar i:nth-child(2){background:#febc2e}.shot .bar i:nth-child(3){background:#28c840}
+.shot img{display:block;width:100%}
+.code{border-radius:16px;padding:20px;background:var(--ink);color:#cfe1ff;font:13px/1.5 "JetBrains Mono",monospace;white-space:pre;overflow:hidden;box-shadow:0 24px 50px #101a3c26}
+.code em{font-style:normal;color:var(--red2)}
+@media (max-width:760px){.pj>button{grid-template-columns:2.4em minmax(0,1fr) auto}.pj .k{display:none}.bi{grid-template-columns:1fr;padding-left:4px}}
+</style>
+      <section class="sec" id="work" aria-labelledby="wkH">
+        <div class="wrap rv">
+          <p class="eb">Work</p>
+          <h2 id="wkH">Things I've <span class="soft">built.</span></h2>
+          <p class="intro">Tap a project to open it — the problem, what I built,
+            and the stack.</p>
+          <div class="list" id="list"></div>
+        </div>
+      </section>
+
+      <style>
+.tl{margin-top:40px;border-top:2px solid var(--ink)}
+.tr{display:grid;grid-template-columns:3.2em minmax(0,.9fr) minmax(0,1.1fr);gap:24px;padding:30px 4px;border-bottom:1px solid var(--line)}
+.tr .n{font:700 13px "JetBrains Mono",monospace;color:var(--red);padding-top:6px}
+.tr h3{font-size:clamp(20px,2.2vw,28px);letter-spacing:-.03em}
+.tr .org{font-weight:700;color:var(--red);margin-top:6px}
+.tr .when{font:500 12px "JetBrains Mono",monospace;letter-spacing:.1em;color:var(--mute);margin-top:6px;text-transform:uppercase}
+.tr .ty{display:inline-block;margin-top:10px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid var(--line);font:700 11px "Inter Tight",sans-serif}
+.tr ul{margin:0;padding-left:18px;color:var(--ink2)}
+.tr li{margin:4px 0}
+.tr li::marker{content:"◆  ";color:var(--gold);font-size:.8em}
+@media (max-width:760px){.tr{grid-template-columns:2.4em minmax(0,1fr)}.tr ul{grid-column:2}}
+</style>
+      <section class="sec" id="journey" aria-labelledby="jH">
+        <div class="wrap rv">
+          <p class="eb">Journey</p>
+          <h2 id="jH">Education &amp; <span class="soft">experience.</span></h2>
+          <div class="tl">
+            <div class="tr"><span class="n">01</span><div><h3>Software
+                  Engineering Programme</h3><p class="org"
+                  style="margin:6px 0 0">Learn2Earn</p><p
+                  class="when">Present</p><span class="ty">Training</span></div>
+              <ul><li>Build Go and Python backends in project-based sprints —
+                  HTTP servers, handlers and tests.</li><li>Shipped an ASCII-art
+                  web server in Go with banner switching and status-code
+                  handling.</li><li>Work in Git workflows with peer review and
+                  documentation, with an AI-engineering focus.</li></ul></div>
+            <div class="tr"><span class="n">02</span><div><h3>Event Web
+                  App</h3><p class="org" style="margin:6px 0 0">Church retreat ·
+                  volunteer</p><p class="when">2026</p><span
+                  class="ty">Project</span></div>
+              <ul><li>Delivered an invitation and registration site used by real
+                  attendees.</li><li>Connected the form to Google Sheets through
+                  a Google Apps Script web app.</li><li>Directed an AI-assisted
+                  build, then customised, tested and deployed it on GitHub
+                  Pages.</li></ul></div>
+            <div class="tr"><span class="n">03</span><div><h3>Cloud &amp; DevOps
+                  Certification</h3><p class="org"
+                  style="margin:6px 0 0">NVIT</p><p
+                  class="when">Certified</p><span
+                  class="ty">Certification</span></div>
+              <ul><li>Cloud infrastructure, Linux administration and DevOps
+                  practice.</li></ul></div>
+            <div class="tr"><span class="n">04</span><div><h3>B.Sc.
+                  Microbiology</h3><p class="org"
+                  style="margin:6px 0 0">University degree</p><p
+                  class="when">Graduate</p><span
+                  class="ty">Education</span></div>
+              <ul><li>Laboratory research, data analysis and the scientific
+                  method — the habits I now bring to debugging.</li></ul></div>
+          </div>
+        </div>
+      </section>
+
+      <style>
+.contact{background:var(--ink);color:#fff;border-radius:32px;border-top:4px solid var(--red);margin:0 clamp(8px,2vw,24px) clamp(8px,2vw,24px);position:relative;overflow:hidden}
+.contact .eb{color:var(--red2)}
+.contact h2{font-size:clamp(40px,6vw,84px)}
+.contact h2 .soft{color:var(--red2)}
+.ctg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;align-items:end;margin-top:34px}
+.mail{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.mail a{font:800 clamp(20px,2.6vw,32px) "Inter Tight",sans-serif;letter-spacing:-.03em;color:#fff;text-decoration:none;border-bottom:3px solid var(--red)}
+.copy{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #ffffff55;background:none;color:#fff;font:700 14px "Inter Tight",sans-serif;cursor:pointer}
+.copy:hover{background:#ffffff14}
+.soc{display:grid;gap:10px}
+.soc a,.soc span{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-radius:14px;border:1px solid #ffffff26;text-decoration:none;font-weight:700}
+.soc a:hover{background:#ffffff10}
+.soc span{opacity:.55}
+.contact .btn{border-color:#fff;color:#fff}
+.contact .btn.solid{background:var(--red);border-color:var(--red);color:#fff}
+.contact .btn.solid:hover{background:#e00000}
+.contact .seal2{position:absolute;right:4%;top:8%;width:130px;aspect-ratio:1;opacity:.9}
+.contact .seal2 svg{animation:spin 30s linear infinite}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:26px 24px 34px;max-width:1200px;margin:0 auto;font:500 12px "JetBrains Mono",monospace;letter-spacing:.1em;color:var(--mute);text-transform:uppercase}
+@media (max-width:860px){.ctg{grid-template-columns:1fr}.contact .seal2{display:none}}
+</style>
+      <section class="sec contact" id="contact" aria-labelledby="ctH">
+        <span class="seal2" aria-hidden="true"><svg
+            viewBox="0 0 100 100"><defs><path id="cp2"
+                d="M50 50m-40 0a40 40 0 1 1 80 0a40 40 0 1 1-80 0" /></defs><text
+              font-family="JetBrains Mono,monospace" font-size="8.6"
+              font-weight="700" letter-spacing="2.6" fill="#e2c47a"><textpath
+                href="#cp2" textLength="246" lengthAdjust="spacing">LET'S BUILD
+                ◆ LET'S BUILD ◆ LET'S BUILD ◆</textpath></text><circle cx="50"
+              cy="50" r="6" fill="#ff0000" /></svg></span>
+        <div class="wrap rv">
+          <p class="eb">Contact</p>
+          <h2 id="ctH">Let's build <span class="soft">something
+              real.</span></h2>
+          <div class="ctg">
+            <div>
+              <p
+                style="color:#c3c8e4;max-width:50ch;font-size:18px;margin:0 0 22px">I'm
+                looking for a software engineering internship where I can ship
+                real backend work and grow into AI engineering. If that sounds
+                like your team, I'd love to talk.</p>
+              <div class="mail"><a href="mailto:euniceobeko@gmail.com"
+                  id="mail">euniceobeko@gmail.com</a><button class="copy"
+                  id="copy" type="button">Copy</button></div>
+              <div class="cta" style="margin-top:26px"><a class="btn solid"
+                  href="cv.html">View résumé</a><a class="btn" href="cv.pdf"
+                  download>Download PDF ↓</a></div>
+            </div>
+            <div class="soc">
+              <a href="https://github.com/euniceobeko" target="_blank"
+                rel="noopener">GitHub <span
+                  style="border:0;padding:0;opacity:1">↗</span></a>
+              <span id="li">LinkedIn <em style="font-style:normal">coming
+                  soon</em></span>
+              <a href="https://euniceobeko.github.io/ubeji-deeperlife-retreat/"
+                target="_blank" rel="noopener">Live project <span
+                  style="border:0;padding:0;opacity:1">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer><span>© <span id="yr"></span> Eunice Obeko</span><span>Nigeria ·
+        Remote-ready</span><span>Built &amp; shipped on GitHub
+        Pages</span></footer>
+
+    <script>
+{
+/* ======== EDIT YOUR CONTENT HERE ======== */
+const LINKEDIN = "";  // your LinkedIn URL when ready
+const RIBBON_A = ["Backend", "Python", "Go", "Cloud & DevOps", "REST APIs", "AI Engineering"];
+const RIBBON_B = ["Build it", "Ship it", "Test it", "Learn it"];
+// families: [key, name, colour]
+const FAM = [["lang","Languages","#0c1a45"],["back","Backend","#1f3480"],["ops","Cloud & DevOps","#3f5bb0"],["ai","AI","#ff0000"],["tools","Tools","#7c849f"]];
+// skills: [symbol, name, family, "w" working | "l" learning, where I used it]
+const SKILLS = [
+  ["Py","Python","lang","w","My main language — Django and Flask apps, CLI tools like the expense tracker, calculator and password checker."],
+  ["Go","Go","lang","w","HTTP servers and CLIs in the Learn2Earn programme — the ASCII-art web server and a calculator."],
+  ["Ht","HTML & CSS","lang","w","Layouts and animated pages, including the live event invitation site."],
+  ["Js","JavaScript","lang","l","Form logic, countdowns and Google Sheets integration on the event site; deepening my skills."],
+  ["Sq","SQL","lang","l","Querying and modelling data — learning alongside backend work."],
+  ["Dj","Django","back","w","Building Python web apps with models, views and templates."],
+  ["Fl","Flask","back","w","Lightweight Python web apps and APIs."],
+  ["Ap","REST APIs","back","w","Designing endpoints and handlers in Python and Go."],
+  ["Fa","FastAPI","back","l","My current focus: building modern Python APIs."],
+  ["Aw","AWS","ops","w","Cloud fundamentals from my Cloud & DevOps training."],
+  ["Lx","Linux","ops","w","Daily driver for development, scripting and servers."],
+  ["Sh","Bash","ops","w","Automating setup and repetitive tasks."],
+  ["Gh","GitHub Actions","ops","w","Automations on my GitHub profile, including the contribution snake."],
+  ["Dk","Docker","ops","l","Containerising apps — on the roadmap now."],
+  ["Ll","LLM APIs","ai","l","Next step: calling models like Claude from Python code."],
+  ["Gt","Git","tools","w","Version control and team workflows on every project."],
+  ["Vs","VS Code","tools","w","My editor, with Live Server for front-end work."],
+  ["Gs","Google Apps Script","tools","w","The bridge that saves event registrations into Google Sheets."],
+  ["Gp","GitHub Pages","tools","w","Hosting for this portfolio and my live event site."]
+];
+// projects: [title, type, status("live"|"wip"|"done"), statusText, year, problem/description, stack, links[[label,url]], visual("retreat" | code text)]
+const REPOS = "https://github.com/euniceobeko?tab=repositories";
+const PROJECTS = [
+  ["Event Invitation & Registration","Web · Live product","live","Live","2026",
+   "A church needed attendees to register ahead of a 5-day retreat, with one clean list of who's coming. I delivered an animated invitation site — countdown, programme, gallery — and a registration form with member/invitee logic and age groups that saves every sign-up to Google Sheets.",
+   "JavaScript · HTML/CSS · Google Apps Script · GitHub Pages",
+   [["Visit live site","https://euniceobeko.github.io/ubeji-deeperlife-retreat/"],["Source code","https://github.com/euniceobeko/ubeji-deeperlife-retreat"]],"retreat"],
+  ["ASCII Art Web","Go · Backend","done","Shipped","2026",
+   "A Go HTTP server that turns typed text into ASCII art in the browser — banner switching, form handlers, status-code handling, and a map-based character engine backed by tests.",
+   "Go · net/http · HTML templates · testing",
+   [["Source code","https://github.com/euniceobeko/ascii-art-web"]],
+   " _   _      _ _       \n| | | | ___| | | ___  \n| |_| |/ _ \\ | |/ _ \\ \n|  _  |  __/ | | (_) |\n|_| |_|\\___|_|_|\\___/ "],
+  ["Cash-Flow Engine","Full-stack · Finance","wip","In progress","2026",
+   "A cash-flow tracking application. Prototyped with Lovable and now being refactored into a clean, documented codebase I fully own.",
+   "Prototype in Lovable · refactor in progress",
+   [["Repositories",REPOS]],"<em>// cash-flow engine</em>\nincome  ▸ ▸ ▸  ┐\n                ├─▶ balance\nexpense ▸ ▸ ▸  ┘\n\n<em>status:</em> refactoring…"],
+  ["Password Security Checker","Security · CLI","done","Built","2026",
+   "A tool that checks how strong a password is and flags weak patterns, so people can choose safer passwords.",
+   "Python",
+   [["Source code",REPOS]],"$ check_password\n> Enter password: ********\n\n<em>strength:</em> ██████░░  strong\n<em>tips:</em> add a symbol"],
+  ["Campus Access Manager","Systems · Access control","done","Built","2026",
+   "An access-management system for a campus — keeping track of who can enter which places.",
+   "Python",
+   [["Source code",REPOS]],"<em>ACCESS LOG</em>\n08:02  STU-1042  library   ✔\n08:05  STU-2210  lab-3     ✔\n08:07  VIS-0031  admin     ✖"],
+  ["Python CLI Projects","Python · CLI","done","Built","2025",
+   "A collection of command-line programs, including an expense tracker for recording and organising spending and a menu-driven calculator built with functions and modular logic.",
+   "Python · functions · modular design",
+   [["Source code",REPOS]],"1) Expense tracker\n2) Calculator\n3) Exit\n\nchoose an option > _"],
+  ["Go Calculator","Go · CLI","done","Built","2026",
+   "A command-line calculator written in Go — reading input, choosing the operation and printing the result.",
+   "Go",
+   [["Source code",REPOS]],"$ go run .\n> 12 * 7\n84\n> 144 / 12\n12"]
+];
+/* ======================================== */
+
+document.documentElement.classList.add("js");
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+$("yr").textContent = new Date().getFullYear();
+if (LINKEDIN) $("li").outerHTML = `<a href="${esc(LINKEDIN)}" target="_blank" rel="noopener">LinkedIn <span style="border:0;padding:0;opacity:1">↗</span></a>`;
+
+/* ribbons */
+const rib = (arr, sep) => { const s = arr.map(w => `<span>${esc(w)}</span><i>${sep}</i>`).join(""); return s + s + s + s; };
+$("rbA").innerHTML = rib(RIBBON_A, "✦");
+$("rbB").innerHTML = rib(RIBBON_B, "•");
+
+/* periodic table */
+const famColor = Object.fromEntries(FAM.map(([k, , c]) => [k, c]));
+$("fam").innerHTML = `<button type="button" data-f="all" aria-pressed="true">All</button>` + FAM.map(([k, n, c]) => `<button type="button" data-f="${k}" aria-pressed="false"><i style="background:${c}"></i>${esc(n)}</button>`).join("");
+$("tiles").innerHTML = SKILLS.map(([s, n, f, l], i) => `<button type="button" class="tile ${l === "l" ? "l" : ""}" data-i="${i}" data-f="${f}" style="background:${famColor[f]}" aria-label="${esc(n)} — ${l === "w" ? "working" : "learning"}"><small>${String(i + 1).padStart(2, "0")}</small><b>${esc(s)}</b><span>${esc(n)}</span></button>`).join("");
+const tiles = [...$("tiles").children];
+function show(i) {
+  const [s, n, f, l, w] = SKILLS[i];
+  tiles.forEach((t, j) => t.classList.toggle("sel", j === i));
+  const famName = FAM.find(x => x[0] === f)[1];
+  $("det").innerHTML = `<small>${String(i + 1).padStart(2, "0")} · ${esc(famName)}</small><span class="sym" style="color:${famColor[f]}">${esc(s)}</span><h3>${esc(n)}</h3><span class="lvl" style="${l === "w" ? "background:#0c1a45;color:#fff" : "border:1.5px dashed #ff0000;color:#e00000"}">${l === "w" ? "Working — I build with it" : "Learning — actively building"}</span><p>${esc(w)}</p>`;
+}
+$("tiles").addEventListener("click", e => { const t = e.target.closest(".tile"); if (t) show(+t.dataset.i); });
+$("tiles").addEventListener("mouseover", e => { const t = e.target.closest(".tile"); if (t && matchMedia("(hover:hover)").matches) show(+t.dataset.i); });
+$("fam").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  [...$("fam").children].forEach(x => x.setAttribute("aria-pressed", x === b));
+  const f = b.dataset.f;
+  tiles.forEach(t => t.classList.toggle("dim", f !== "all" && t.dataset.f !== f));
+  const first = tiles.find(t => f === "all" || t.dataset.f === f); if (first) show(+first.dataset.i);
+});
+show(0);
+
+/* projects */
+$("list").innerHTML = PROJECTS.map(([t, k, st, stt, yr, d, stack, links, vis], i) => `
+  <div class="pj${i === 0 ? " open" : ""}">
+    <button type="button" aria-expanded="${i === 0}" aria-controls="pb${i}"><span class="n">${String(i + 1).padStart(2, "0")}</span><span class="t">${esc(t)}</span><span class="k">${esc(k)}</span><span class="st8 ${st}">${esc(stt)}</span></button>
+    <div class="body" id="pb${i}"><div><div class="bi">
+      <div><p>${esc(d)}</p>
+        <div class="spec"><div><small>Type</small><b>${esc(k)}</b></div><div><small>Year</small><b>${esc(yr)}</b></div><div style="grid-column:1/-1"><small>Stack</small><b>${esc(stack)}</b></div></div>
+        <div class="lk">${links.map(([l, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)} ↗</a>`).join("")}</div></div>
+      <div>${vis === "retreat" ? `<div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="assets/retreat-cover.jpg" alt="The event invitation site: flyer rising out of a navy envelope" loading="lazy"></div>` : `<div class="code" aria-hidden="true">${esc(vis).replace(/&lt;em&gt;/g, "<em>").replace(/&lt;\/em&gt;/g, "</em>")}</div>`}</div>
+    </div></div></div>
+  </div>`).join("");
+$("list").addEventListener("click", e => {
+  const b = e.target.closest(".pj > button"); if (!b) return;
+  const pj = b.parentElement, open = !pj.classList.contains("open");
+  pj.classList.toggle("open", open); b.setAttribute("aria-expanded", open);
+});
+
+/* count-up */
+const counter = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return; counter.unobserve(e.target);
+  const el = e.target, to = +el.dataset.count;
+  if (calm) { el.textContent = to; return; }
+  const t0 = performance.now();
+  (function f(t) { const p = Math.min(1, (t - t0) / 1400); el.textContent = Math.round(to * (1 - (1 - p) ** 3)); if (p < 1) requestAnimationFrame(f); })(t0);
+}), {threshold: .6});
+document.querySelectorAll("[data-count]").forEach(el => counter.observe(el));
+
+/* lanyard badge — drag to swing */
+const badge = $("badge"), strap = $("strap");
+let ang = calm ? 0 : 14, vel = 0, drag = false, lastX = 0;
+function render() { badge.style.transform = `rotate(${ang}deg)`; strap.style.transform = `rotate(${ang * .55}deg)`; }
+function tickSwing() {
+  if (!drag) { vel += -ang * .012; vel *= .985; ang += vel; }
+  render();
+  if (Math.abs(ang) > .02 || Math.abs(vel) > .02 || drag) requestAnimationFrame(tickSwing); else { ang = 0; render(); running = false; }
+}
+let running = false;
+const kick = () => { if (!running && !calm) { running = true; requestAnimationFrame(tickSwing); } };
+badge.addEventListener("pointerdown", e => { drag = true; lastX = e.clientX; badge.setPointerCapture(e.pointerId); kick(); });
+badge.addEventListener("pointermove", e => { if (!drag) return; const dx = e.clientX - lastX; lastX = e.clientX; ang = Math.max(-40, Math.min(40, ang + dx * .25)); vel = dx * .12; });
+const end = () => { drag = false; };
+badge.addEventListener("pointerup", end); badge.addEventListener("pointercancel", end);
+new IntersectionObserver((es, ob) => es.forEach(e => { if (e.isIntersecting) { ang = 18; vel = 0; kick(); ob.disconnect(); } }), {threshold: .4}).observe(badge);
+render();
+
+/* copy email */
+$("copy").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText("euniceobeko@gmail.com"); $("copy").textContent = "Copied ✓"; }
+  catch (e) { $("copy").textContent = "Select & copy"; }
+  setTimeout(() => { $("copy").textContent = "Copy"; }, 2200);
+});
+
+/* ===== hero: pen width, revolving skills, eyes, poke & pull, trail ===== */
+(function(){
+  const sw = document.querySelector(".sig .sw");
+  if (sw) document.querySelector(".sig").style.setProperty("--sw", sw.offsetWidth + "px");
+})();
+const ORBIT = ["Python", "Go", "AWS", "Django", "Linux", "FastAPI", "Docker", "Git", "Flask", "REST APIs"];
+const TRAIL = ["Python", "Go", "Cloud", "DevOps", "AI", "APIs", "Linux", "Django", "Git", "Bash"];
+const port = $("port"), orbit = $("orbit"), tilt = $("tilt"), face = $("face"), img = $("faceImg"), cv = $("faceCv");
+const coarse = matchMedia("(pointer: coarse)").matches;
+if (coarse) document.querySelector(".poke").textContent = "↖ tap my face";
+orbit.innerHTML = ORBIT.map((t, i) => `<span class="orb${i % 3 === 1 ? " n" : ""}"><i></i>${esc(t)}</span>`).join("");
+const orbs = [...orbit.children];
+let pX = null, pY = null; // pointer
+addEventListener("pointermove", e => { if (e.pointerType === "mouse") { pX = e.clientX; pY = e.clientY; } }, {passive: true});
+document.documentElement.addEventListener("mouseleave", () => { pX = pY = null; });
+
+/* eyes (image pixels) */
+const EYES = [{x: 232, y: 155}, {x: 304, y: 141}];
+const ctx = cv.getContext("2d");
+const off = document.createElement("canvas"); off.width = 44; off.height = 26;
+const octx = off.getContext("2d");
+let eyeX = 0, eyeY = 0, blinkAt = performance.now() + 2500, live = false;
+function drawFace(now) {
+  ctx.clearRect(0, 0, 539, 620);
+  ctx.drawImage(img, 0, 0, 539, 620);
+  // blink: 0 → 1 → 0 over 160ms
+  let b = 0; const bt = now - blinkAt;
+  if (bt > 0 && bt < 170) b = 1 - Math.abs(bt / 85 - 1);
+  if (bt >= 170) blinkAt = now + 2600 + Math.random() * 3800;
+  for (const e of EYES) {
+    octx.globalCompositeOperation = "source-over";
+    octx.clearRect(0, 0, 44, 26);
+    octx.drawImage(img, e.x - 22 - eyeX, e.y - 13 - eyeY, 44, 26, 0, 0, 44, 26);
+    if (b > 0) { // lid: stretch the skin just above the eye down over it
+      const h = 26 * b;
+      const lidY = Math.max(1, h * .75 + 4);
+      octx.drawImage(img, e.x - 22, e.y - 21, 44, 8, 0, 0, 44, lidY);
+      octx.strokeStyle = "rgba(38,20,14," + (.55 + .4 * b).toFixed(2) + ")"; octx.lineWidth = 1.8; octx.lineCap = "round";
+      octx.beginPath(); octx.moveTo(8, lidY - 1); octx.quadraticCurveTo(22, lidY + 2.5 * b, 36, lidY - 1); octx.stroke();
+    }
+    octx.globalCompositeOperation = "destination-in";
+    octx.save(); octx.translate(22, 13); octx.scale(1, .5);
+    const g = octx.createRadialGradient(0, 0, 0, 0, 0, 15);
+    g.addColorStop(0, "#000"); g.addColorStop(.62, "#000"); g.addColorStop(1, "transparent");
+    octx.fillStyle = g; octx.beginPath(); octx.arc(0, 0, 15, 0, Math.PI * 2); octx.fill(); octx.restore();
+    ctx.drawImage(off, e.x - 22, e.y - 13);
+  }
+}
+function startFace() { if (live || calm) return; try { drawFace(performance.now()); face.classList.add("live"); live = true; } catch (e) {} }
+if (img.complete) startFace(); else img.addEventListener("load", startFace);
+
+/* poke & pull */
+let pull = {x: 0, y: 0, vx: 0, vy: 0, down: false, sx: 0, sy: 0, moved: false};
+const ouch = $("ouch"), LINES = ["Ouch!", "Hey! 👋", "That tickles!", "Hire me? 😄"];
+let li = 0, ouchT = 0;
+function say() { ouch.textContent = LINES[li++ % LINES.length]; ouch.classList.add("on"); clearTimeout(ouchT); ouchT = setTimeout(() => ouch.classList.remove("on"), 1300); }
+face.addEventListener("pointerdown", e => {
+  pull.down = true; pull.moved = false; pull.sx = e.clientX - pull.x * 2.4; pull.sy = e.clientY - pull.y * 2.4;
+  if (e.pointerType === "mouse") { face.setPointerCapture(e.pointerId); face.classList.add("grab"); }
+  else { pull.vy = -9; pull.vx = (Math.random() - .5) * 10; } // tap on touch = poke
+  say();
+});
+face.addEventListener("pointermove", e => {
+  if (!pull.down || e.pointerType !== "mouse") return;
+  pull.moved = true;
+  pull.x = Math.max(-60, Math.min(60, (e.clientX - pull.sx) / 2.4));
+  pull.y = Math.max(-60, Math.min(60, (e.clientY - pull.sy) / 2.4));
+  pull.vx = pull.vy = 0;
+});
+const release = () => { if (!pull.down) return; pull.down = false; face.classList.remove("grab"); if (!pull.moved) { pull.vy = -10; } };
+face.addEventListener("pointerup", release); face.addEventListener("pointercancel", release);
+
+/* trail tiles */
+const trail = $("trail"); let lastT = {x: -999, y: -999}, ti = 0;
+port.addEventListener("pointermove", e => {
+  if (e.pointerType !== "mouse" || pull.down || calm) return;
+  const r = port.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+  if (Math.hypot(x - lastT.x, y - lastT.y) < 95) return;
+  lastT = {x, y};
+  const t = document.createElement("span");
+  t.className = "tt" + (ti % 3 === 2 ? " r" : "");
+  t.textContent = TRAIL[ti++ % TRAIL.length];
+  t.style.left = x + "px"; t.style.top = y + "px"; t.style.setProperty("--rot", ((Math.random() - .5) * 18).toFixed(1) + "deg");
+  trail.appendChild(t);
+  while (trail.children.length > 7) trail.firstChild.remove();
+  setTimeout(() => t.remove(), 1350);
+});
+
+/* main loop */
+let tX = 0, tY = 0, orbA = 0, lastNow = performance.now(), heroOn = true;
+new IntersectionObserver(([e]) => { heroOn = e.isIntersecting; }).observe(port);
+function loop(now) {
+  const dt = Math.min(50, now - lastNow); lastNow = now;
+  if (heroOn) {
+    const r = face.getBoundingClientRect();
+    // look direction from between the eyes
+    let nx = 0, ny = 0;
+    if (pX !== null && !coarse) {
+      const ex = r.left + r.width * (268 / 539), ey = r.top + r.height * (148 / 620);
+      const dx = pX - ex, dy = pY - ey, d = Math.hypot(dx, dy) || 1, k = Math.min(1, d / 320);
+      nx = dx / d * k; ny = dy / d * k;
+    }
+    const s = 1 - Math.exp(-dt / 140);
+    tX += (nx - tX) * s; tY += (ny - tY) * s;
+    eyeX = tX * 3.2; eyeY = tY * 1.8;
+    tilt.style.transform = `perspective(1000px) rotateY(${tX * 7}deg) rotateX(${-tY * 5}deg) translate3d(${tX * 6}px,${tY * 4}px,0)`;
+    // rubber spring
+    if (!pull.down) { pull.vx += -pull.x * .09; pull.vy += -pull.y * .09; pull.vx *= .82; pull.vy *= .82; pull.x += pull.vx; pull.y += pull.vy; }
+    const px = pull.x, py = pull.y;
+    face.style.transform = `translate(${px * .55}px,${py * .35}px) skewX(${-px * .12}deg) scale(${1 + Math.abs(px) * .0012},${1 - py * .0022})`;
+    if (live) drawFace(now);
+    // revolving skills
+    orbA += dt * 0.00018;
+    const pr = port.getBoundingClientRect(), W = pr.width, H = pr.height;
+    const cx = W / 2, cy = H - H * .04 - W * .42, rx = W * (W < 420 ? .44 : .56), ry = W * .16, tiltA = -.16;
+    orbs.forEach((o, i) => {
+      const a = orbA + i / orbs.length * Math.PI * 2;
+      const ox = Math.cos(a) * rx, oy = Math.sin(a) * ry;
+      const x = cx + ox * Math.cos(tiltA) - oy * Math.sin(tiltA), y = cy + ox * Math.sin(tiltA) + oy * Math.cos(tiltA);
+      const depth = Math.sin(a); // -1 back, +1 front
+      const sc = .78 + (depth + 1) * .14;
+      o.style.transform = `translate(${x - o.offsetWidth / 2}px,${y - o.offsetHeight / 2}px) scale(${sc.toFixed(3)})`;
+      o.style.opacity = (.45 + (depth + 1) * .275).toFixed(2);
+      o.style.zIndex = depth > 0 ? 3 : 1;
+    });
+  }
+  requestAnimationFrame(loop);
+}
+if (calm) {
+  const pr = port.getBoundingClientRect();
+  orbs.forEach((o, i) => { const a = i / orbs.length * Math.PI * 2; o.style.transform = `translate(${pr.width / 2 + Math.cos(a) * pr.width * .56 - o.offsetWidth / 2}px,${pr.height * .5 + Math.sin(a) * pr.width * .16}px)`; o.style.zIndex = Math.sin(a) > 0 ? 3 : 1; });
+} else requestAnimationFrame(loop);
+
+/* reveal + active nav */
+const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); seen.unobserve(e.target); } }), {threshold: .08});
+document.querySelectorAll(".rv").forEach(el => seen.observe(el));
+const links = [...$("pill").querySelectorAll("a")];
+const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id)); }), {rootMargin: "-45% 0px -50% 0px"});
+document.querySelectorAll("section[id]").forEach(s => spy.observe(s));
+}
+</script>
+  </body>
+</html>
